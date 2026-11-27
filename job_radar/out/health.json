@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "generated": "2026-11-27T17:19:20+00:00",
+ "generated": "2026-11-27T17:22:41+00:00",
  "trigger": "push",
  "cron": "",
  "status": "ok",
@@ -13,7 +13,7 @@
    "capped": [
     "Prozessmanager: 300 of 463",
     "Process Manager: 300 of 379",
-    "Organisation und Prozesse: 300 of 4343",
+    "Organisation und Prozesse: 300 of 4344",
     "Operational Excellence: 300 of 304",
     "Lean Management: 300 of 955",
     "Business Analyst: 300 of 517",
@@ -24,7 +24,7 @@
     "Microsoft Dynamics: 300 of 1033",
     "Prozessautomatisierung: 300 of 368",
     "Copilot: 300 of 359",
-    "KI Prozesse: 300 of 1857",
+    "KI Prozesse: 300 of 1858",
     "Digital Transformation: 300 of 1382",
     "Junior Consultant: 300 of 347",
     "Traineeprogramm: 300 of 480"
@@ -32,7 +32,7 @@
   },
   "indeed": {
    "searches": 13,
-   "rows": 220,
+   "rows": 233,
    "errors": []
   }
  },

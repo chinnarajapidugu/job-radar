@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T17:19:20+00:00",
+ "generated": "2026-11-27T17:22:41+00:00",
  "health": {
   "status": "ok",
   "problems": []
@@ -24,7 +24,7 @@
     "Prozessberater": 21,
     "Business Process Consultant": 162,
     "Process Owner": 91,
-    "Organisation und Prozesse": 4343,
+    "Organisation und Prozesse": 4344,
     "Operational Excellence": 304,
     "Process Excellence": 262,
     "Lean Management": 955,
@@ -47,7 +47,7 @@
     "Digitalisierungsmanager": 20,
     "Power Automate": 174,
     "Copilot": 359,
-    "KI Prozesse": 1857,
+    "KI Prozesse": 1858,
     "Digital Transformation": 1382,
     "Junior Consultant Prozess": 25,
     "Junior Consultant Digitalisierung": 34,
@@ -73,7 +73,7 @@
    "capped": [
     "Prozessmanager: 300 of 463",
     "Process Manager: 300 of 379",
-    "Organisation und Prozesse: 300 of 4343",
+    "Organisation und Prozesse: 300 of 4344",
     "Operational Excellence: 300 of 304",
     "Lean Management: 300 of 955",
     "Business Analyst: 300 of 517",
@@ -84,7 +84,7 @@
     "Microsoft Dynamics: 300 of 1033",
     "Prozessautomatisierung: 300 of 368",
     "Copilot: 300 of 359",
-    "KI Prozesse: 300 of 1857",
+    "KI Prozesse: 300 of 1858",
     "Digital Transformation: 300 of 1382",
     "Junior Consultant: 300 of 347",
     "Traineeprogramm: 300 of 480"
@@ -92,19 +92,19 @@
   },
   "indeed": {
    "searches": 13,
-   "rows": 220,
+   "rows": 233,
    "errors": []
   }
  },
  "dropped": {
   "older than window": 5590,
-  "title filter": 691,
+  "title filter": 695,
   "part-time only": 54,
   "outside Germany": 111,
-  "staffing agency": 345
+  "staffing agency": 347
  },
- "pool_after_filters": 604,
- "scored": 194,
+ "pool_after_filters": 608,
+ "scored": 198,
  "candidates": [
   {
    "source": "indeed",
@@ -713,45 +713,6 @@
    "requirements_found": true
   },
   {
-   "source": "indeed",
-   "refnr": "in-1ed35f32f8641b9e",
-   "title": "Specialist Accounting & Digital Processes (w/m/d)",
-   "company": "freenet",
-   "location": "Büdelsdorf, SH, Germany",
-   "posted": "2026-11-24",
-   "first_posted": "",
-   "homeoffice": false,
-   "contract": "",
-   "fulltime": true,
-   "url": "https://de.indeed.com/viewjob?jk=1ed35f32f8641b9e",
-   "apply_url": "https://freenet-group.onlyfy.jobs/job/7au2g288ynb2gp2tb8gzlutyiyeqap",
-   "description": "freenet bietet ein umfangreiches Portfolio rund um die Themen Mobilfunk, Internet und TV-Entertainment. Online auf www.freenet.de sowie in rund 520 eigenen Shops erhält jeder Kunde die ideale Lösung für sein digitales Leben. Deutschlandweit beraten wir persönlich, unabhängig und individuell.  \n  \n**Das erwartet dich**  \n\nDu bist im Finanz- und Rechnungswesen zu Hause und möchtest die Zukunft unseres Finanzbereichs aktiv mitgestalten? Dann bring bei uns Deine Expertise dort ein, wo Rechnungswesen, Prozessoptimierung und moderne Technologien zusammenkommen.\n\nWir suchen eine Persönlichkeit, die fundiertes Know-how im Finanz- und Rechnungswesen mit Begeisterung für neue Technologien verbindet. Jemanden, der Prozesse versteht, Optimierungspotenziale erkennt und moderne Lösungen nutzt, um das Finanz- und Rechnungswesen aktiv weiterzuentwickeln.\n\nAn der Schnittstelle von Finanz- und Rechnungswesen sowie IT gestaltest Du die Weiterentwicklung von Prozessen, Systemen und Arbeitsweisen aktiv mit und trägst so zur Zukunftsfähigkeit unseres Finanzbereichs bei.\n\n  \n  \n\n**Deine Aufgaben**\n------------------\n\n* Du bringst Deine Expertise im Finanz- und Rechnungswesen insbesondere bei Bilanzierungs-, Abschluss- und Reporting-Prozessen ein und entwickelst diese gemeinsam mit den Fachbereichen weiter\n* Du treibst die Digitalisierung und Automatisierung im Rechnungswesen voran und unterstützt den Einsatz moderner Technologien und KI-Anwendungen\n* Du arbeitest mit Lösungen wie Microsoft Copilot, Power Automate und Power BI, entwickelst bestehende Anwendungen weiter und bringst neue Ideen in die Praxis\n* Du übernimmst Verantwortung in bereichsübergreifenden Projekten und arbeitest eng mit Kolleg:innen aus dem Finanz- und Rechnungswesen, der IT und weiteren Fachbereichen zusammen\n\n  \n  \n\n**Dein Profil**\n---------------\n\n* Du bist Bilanzbuchhalter (IHK) oder verfügst über eine vergleichbare Qualifikation und bringst fundierte Berufserfahrung im Finanz- und Rechnungswesen mit\n* Bilanzierungs-, Abschluss- und Reporting-Prozesse sind Dir aus der Praxis vertraut und Du bringst ein gutes Verständnis für die Prozesse und Zusammenhänge im Finanz- und Rechnungswesen mit\n* Du denkst in Prozessen, erkennst Optimierungspotenziale und hast idealerweise bereits Projekte zur Weiterentwicklung von Abläufen oder Systemen begleitet\n* Du verfügst über gute SAP-Kenntnisse, arbeitest Dich schnell in neue Technologien ein und interessierst Dich für Digitalisierung, Automatisierung und Künstliche Intelligenz\n* Erfahrungen mit Microsoft Copilot, Power Automate, Power BI oder vergleichbaren Lösungen sind willkommen\n* Du überzeugst durch analytisches Denkvermögen, Eigeninitiative und die Freude daran, gemeinsam mit dem Finanz- und Rechnungswesen sowie der IT die besten Lösungen zu entwickeln\n\nDeine fachliche Qualifikation und Deine Erfahrung sind uns wichtiger als ein geradliniger Lebenslauf. Wenn Du das Finanz- und Rechnungswesen verstehst und die Möglichkeiten moderner Technologien aktiv nutzen möchtest, freuen wir uns darauf, Dich kennenzulernen.\n\n  \n\n**Deine Benefits**\n------------------\n\n* Modernes Arbeitsumfeld\n* Mobiles Arbeiten\n* Mitarbeitervergünstigungen\n* Qualifizierung\n* Flexible Arbeitszeiten\n* Subventioniertes Fitnessstudio\n  \n\n  \n\n**Klingt spannend? Dann bewirb Dich jetzt!**\n--------------------------------------------\n\n**Kontakt**  \n\n**Nicole Eberhardt**  \nManager Human Resources",
-   "matched_keywords": [
-    "Prozessoptimierung",
-    "SAP",
-    "KI/AI",
-    "Automatisierung",
-    "Stakeholder",
-    "Digitalisierung"
-   ],
-   "flags": {
-    "german_c1": false,
-    "german_level": null,
-    "english_ok": false,
-    "years_required": null,
-    "leadership": false,
-    "junior": false,
-    "nrw": false,
-    "off_profile_title": false,
-    "domain_gap": null
-   },
-   "radar_score": 69,
-   "first_seen": "2026-11-24",
-   "new_today": false,
-   "description_chars_full": 3410,
-   "requirements_found": true
-  },
-  {
    "source": "arbeitsagentur",
    "refnr": "10001-1004058242-S",
    "title": "(Junior) Consultant Digitalisierung & Prozesse im Public Sector (m/w/d)",
@@ -840,6 +801,7 @@
    "url": "https://de.indeed.com/viewjob?jk=4a58c9aab5bc701b",
    "apply_url": "https://isaconjobs.heavenhr.com/jobs/_WmF7JG6GMXnwVSj2bWjZ1w_/apply?language=de",
    "description": "Berufliche Position\n\nBerufsbezeichnung\n\nJunior Business Analyst IT-Compliance & Support (m/w/d) für den Berufseinstieg\n\nStandort\n\nMünchen\n\nAbteilung\n\nHOLISTIC42 GmbH\n\nBeschäftigungsart\n\nVollzeit\n\nVeröffentlicht am\n\n25.11.2026\n\n  \n\n**Du suchst den perfekten Start ins Berufsleben?**\n\nAm besten begleitet von einem Team, das dir hilft, dich vom Talent zum Profi zu entwickeln? Dann starte noch heute mit uns in deinen **Beruf mit Weiterbildung!**\n\nAktuell suchen wir zur weiteren Verstärkung unseres Teams in München ab sofort eine/n\n\n  \n\n**Junior Business Analyst (m/w/d) für den Berufseinstieg im Bereich IT-Compliance & Support**\n\n  \n\n**Unser Angebot:**\n\n* Wir bieten dir eine unbefristete Festanstellung\n* Ein auf dich abgestimmter Schulungsplan unterstützt dich bei deiner praxisorientierten Einarbeitung\n* Eine marktgerechte Vergütung\n* Du bist von Beginn als Junior Business Analyst (m/w/d) im Projekt tätig, nimmst Anforderungen auf und wirkst an der Lösungsfindung mit\n* In allen Projektphasen wirst du von erfahrenen Mentoren begleitet und unterstützt\n* Wir gehen mit der Zeit, es besteht die Möglichkeit im Home-Office zu arbeiten\n* Den Weg ins Büro mit dem ÖPNV unterstützen wir mit einem Zuschuss\n* Du profitierst außerdem von vielfältigen und attraktiven Mitarbeiterangeboten\n  \n\n**Dafür suchen wir dich:**\n\n* Du bist das Bindeglied zwischen Fachbereich und der IT\n* Du begleitest als technischer Ansprechpartner den Fachbereich beim Ausbau der eingesetzten IT-Systeme im Bereich Compliance und IT-Security\n* Du arbeitest in einem interdisziplinären Team\n* Du steuerst alle Aktivitäten rund um die Systeme in deinem Verantwortungsbereich, von der Anforderungsaufnahme, über den Test, bis zur Produktiven Betreuung\n* Dabei bewertest, analysierst, planst und begleitest du die Anforderungen\n* Du bist für die Optimierung, Weiterentwicklung und Digitalisierung von Prozessen mitverantwortlich\n* Regelmäßige Reportings führst du durch und bringst Optimierungen mit ein\n  \n\n**Was du mitbringst:**\n\n* Du hast ein abgeschlossenes Studium im Bereich Wirtschaftsinformatik, (Wirtschafts-)Mathematik, oder Naturwissenschaften mit IT-Bezug\n* Du hast starke analytische und konzeptionelle Fähigkeiten\n* Du bist kommunikativ und arbeitest gerne an Lösungen, statt Probleme zu sehen\n* Du hast Interesse dich mit neuen Technologien auseinanderzusetzen\n* Du arbeitest gerne qualitätsbewusst und strukturiert\n* Deutsch fließend in Wort und Schrift\n  \n\n  \n\nHört sich cool und nach einem perfekten Karriereeinstieg an? Du hast das Programm aber noch nicht ganz verstanden? Dann melde dich bei deinem Ansprechpartner telefonisch oder bewirb dich direkt bei uns auf unserer Homepage oder per Mail an Bewerbungen@HOLISTIC42.de.",
+   "also_on": [],
    "matched_keywords": [
     "Stakeholder",
     "Anforderungsanalyse",
@@ -1216,28 +1178,30 @@
   },
   {
    "source": "indeed",
-   "refnr": "in-81e914c338af372a",
-   "title": "Business Analyst (w/m/d)",
-   "company": "MKS",
+   "refnr": "in-9619e8596c8ac7a7",
+   "title": "Projektkoordinator (m/w/d) Operative Projektsteuerung & Prozessoptimierung",
+   "company": "grey engineering GmbH",
    "location": "Berlin, BE, Germany",
-   "posted": "2026-11-26",
+   "posted": "2026-11-25",
    "first_posted": "",
    "homeoffice": false,
    "contract": "",
    "fulltime": true,
-   "url": "https://de.indeed.com/viewjob?jk=81e914c338af372a",
-   "apply_url": "https://mksinst.wd1.myworkdayjobs.com/MKSCareersEMEA/job/Germany-Berlin/Business-Analyst_R21837",
-   "description": "**A Day in Your Life at MKS:**\n\nMKS is hiring a Business Analyst to support our Information Technology group who will collaborate closely with stakeholders to gather requirements, implement systems, and workflow processes that drive efficiencies and business enablement.\n\nThe successful candidate will have a background in both business and IT and will have an understanding of the high-tech manufacturing industry and report into our Business Technology Group. We’re looking for a responsible, articulate and motivated individual who is a critical thinker and problem solver.\n\nYou will work closely with business technology leaders, project managers, business stakeholders and it delivery teams.\n\n**You Will Make an Impact by:**\n\n* Gather intelligence from corporate executives and middle managers about needs and future growth\n* Partner with application and infrastructure delivery leaders to ensure each initiative is understood and thoroughly scoped to meet a specific need articulated by the business\n* Evaluate, experiment and recommend new opportunities for enhancing our software, hardware and IT processes\n* Collaborate with stakeholders to understand business needs and translate them into requirements / features\n* Conduct thorough analysis of business processes and workflows to identify areas for improvement\n* Compile and distribute artifacts to be leveraged for scoping and traceability\n* Partner with the IT Quality Assurance organization to identify and evaluate business use cases to be leveraged in testing procedures\n* Understand and consult with stakeholders and the IT department on the newest technology and its implications in the industry as opportunities for innovation\n* Ensure organization change management and business readiness activities are documented and executed to end-users on new systems and processes\n\n**Skills You Bring:**\n\n* Bachelor’s degree in Computer Science, Information Technology, or Business Administration discipline or equivalent work experience, required\n* Experience in an Analyst position related to information technology and/or finance\n* Relational understanding of ERP’s (e.g.: SAP, Oracle), HRIS (e.g.: Workday), PLM\n* Strong analytical and problem-solving abilities, with a keen attention to detail\n* Proficiency in Office Productivity Tools, Microsoft Office 365, Business Process management tools and/or Visio, Jira or other project management tool\n* High performance orientation, self-motivated and focused on continuous improvement\n\nWe can't wait to meet you !\n\n#LI-TD1\n\nGlobally, our policy is to recruit individuals from wide and diverse backgrounds. However, certain positions require access to controlled goods and technologies subject to various export control regulations. Applicants for these positions may be limited (by, for example, their countries of citizenship, country of origin, or immigration status) where required by law or governmental contact, and/or employment made contingent upon the issuance of appropriate governmental licensing.\n\nMKS Inc. and its affiliates and subsidiaries (“MKS”) is an affirmative action and equal opportunity employer: diverse candidates are encouraged to apply. We win as a team and are committed to recruiting and hiring qualified applicants regardless of race, color, national origin, sex (including pregnancy and pregnancy-related conditions), religion, age, ancestry, physical or mental disability or handicap, marital status, membership in the uniformed services, veteran status, sexual orientation, gender identity or expression, genetic information, or any other category protected by applicable law. Hiring decisions are based on merit, qualifications and business needs. We conduct background checks and drug screens, in accordance with applicable law and company policies. MKS is generally only hiring candidates who reside in states where we are registered to do business.\n\nMKS is committed to working with and providing reasonable accommodations to qualified individuals with disabilities. If you need a reasonable accommodation during the application or interview process due to a disability, please contact us at: accommodationsatMKS@mksinst.com .\n\nIf applying for a specific job, please include the requisition number (ex: RXXXX), the title and location of the role",
+   "url": "https://de.indeed.com/viewjob?jk=9619e8596c8ac7a7",
+   "apply_url": "https://k59932.coveto.de/job-projektkoordinator-m-w-d-operative-projektsteuerung-prozessoptimierung-berlin-6968.html?utm_source=indeed&utm_medium=organic",
+   "description": "Wir suchen aktuell:\n\n**Projektkoordinator (m/w/d) Operative Projektsteuerung & Prozessoptimierung**\n==============================================================================\n\nBerlin - Teilzeit - Vormittag  \n  \n\nGemeinsam mit unserem Kunden, einem Weltmarktführer aus dem Bereich der Energietechnik, suchen wir zum nächstmöglichen Zeitpunkt am Standort Berlin einen Projektkoordinator (m/w/d) im Bereich Operative Projektsteuerung & Prozessoptimierung\n\nDie Position ist ab sofort, zunächst befristet bis zum 31.05.2027 sowie in Teilzeit (25h/Woche) zu besetzen.\n\n**Folgende Herausforderungen erwarten Sie als Projektkoordinator (m/w/d) Operative Projektsteuerung & Prozessoptimierung:**\n===========================================================================================================================\n\n* Koordination und Nachverfolgung sämtlicher offener operativer Projektthemen, insbesondere Bestellungen (Purchase Orders), Bestell\n[…]\nanforderungen, Lieferantenregistrierungen, NDAs, Verträge und Genehmigungsprozesse\n* Sicherstellung einer transparenten Übersicht über den aktuellen Bearbeitungsstatus, Zuständigkeiten, nächste Schritte und Fristen aller offenen Vorgänge\n* Proaktive Abstimmung und Kommunikation mit internen Schnittstellen wie Einkauf, Recht, Intellectual Property (IP), Finance und weiteren Fachbereichen zur termingerechten Bearbeitung offener Themen\n* Priorisierung zeitkritischer Vorgänge in enger Zusammenarbeit mit den Projektleitern sowie frühzeitige Identifikation und Eskalation möglicher Verzögerungen\n* Erstellung von Statusberichten, Kennzahlen und Dashboards zur Überwachung von Bearbeitungszeiten, offenen Vorgängen und wiederkehrenden Prozessengpässen\n* Analyse bestehender Abläufe und Identifikation von Optimierungspotenzialen zur Vereinfachung und Beschleunigung bereichsübergreifender Prozesse\n* Entwicklung und Umsetzung von Maßnahmen zur Standardisierung, Digitalisierung und Automatisierung wiederkehrender administrativer Tätigkeiten\n* Einsatz digitaler Tools und KI-basierter Lösungen zur Verbesserung der Prozessübersicht, des Reportings und der operativen Projektunterstützung\n\n**Womit Sie uns überzeugen:**\n=============================\n\n* Abgeschlossenes Studium im Bereich Betriebswirtschaftslehre, Supply Chain Management, Wirtschaftsingenieurwesen, Wirtschaftsinformatik oder eine vergleichbare Qualifikation; alternativ einschlägige Berufserfahrung\n* Berufserfahrung in der Projektkoordination, im Einkauf, Supply Chain Management, Projektmanagement-Support oder in einer vergleichbaren bereichsübergreifenden Funktion\n* Ausgeprägtes Organisationsgeschick sowie eine strukturierte und analytische Arbeitsweise mit der Fähigkeit, mehrere parallele Vorgänge eigenständig zu koordinieren und konsequent nachzuverfolgen\n* Kommunikationsstärke, ausgeprägte Serviceorientierung und sicheres Stakeholdermanagement im Umgang mit unterschiedlichen internen Fachbereichen\n* Sicherer Umgang mit digitalen Anwendungen, insbesondere Excel, Power BI, Power Automate oder vergleichbaren Tools; Interesse an KI-gestützten Lösungen sowie sehr gute Deutsch- und Englischkenntnisse in Wort und Schrift\n\n**Das bieten wir Ihnen:**\n=========================\n\n* Unbefristeten Arbeitsvertrag zur sicheren Zukunftsplanung\n* Eine attraktive, leistungsgerechte und tariflich abgesicherte Vergütung – je nach Qualifikation und Erfahrung zwischen 3500 und 4500 Euro brutto pro Monat\n* Exklusive Mitarbeiterrabatte (Reiseportale, Schmuck, Mietwagen, Sportartikel, Elektroartikel, Möbelhäuser, regionale Restaurantvergünstigungen, Sport- und Freizeitveranstaltungen, u.v.m.)\n* Sehr lukratives Mitarbeiter-werben-Mitarbeiter- Empfehlungsprogramm\n* Flexible Arbeitszeiten sowie, je nach Position, die Option zum mobilen Arbeiten zur optimalen Vereinbarung von Familie und Beruf\n* Persönlicher Ansprechpartner für Ihre Fragen, Themen oder sonstigen Anliegen\n* Ein offenes und familiäres Miteinander\n* Eine spannende und abwechslungsreiche Tätigkeit im Rahmen eines innovativen Umfeldes\n* Wertschätzung und eine Arbeitsatmosphäre, die für gute Energie sorgt\n\n**Haben wir Ihr Interesse geweckt?**\n====================================\n\nDann bewerben Sie sich als Projektkoordinator (m/w/d) Operative Projektsteuerung & Prozessoptimierung in Berlin direkt online und klicken Sie unten auf den Button.\n\nLaden Sie dazu bitte Ihre Bewerbungsunterlagen, unter Angabe des frühestmöglichen Eintrittstermins und Ihrer Gehaltsvorstellung, in einem PDF-Dokument mit einer ma",
    "matched_keywords": [
-    "Prozessmanagement",
-    "ERP",
-    "SAP",
+    "Prozessoptimierung",
+    "Excel",
+    "KI/AI",
+    "Automatisierung",
     "Stakeholder",
-    "Anforderungsanalyse"
+    "Anforderungsanalyse",
+    "Digitalisierung"
    ],
    "flags": {
     "german_c1": false,
-    "german_level": null,
+    "german_level": "very_good",
     "english_ok": false,
     "years_required": null,
     "leadership": false,
@@ -1249,7 +1213,7 @@
    "radar_score": 65,
    "first_seen": "2026-11-25",
    "new_today": false,
-   "description_chars_full": 4291,
+   "description_chars_full": 4845,
    "requirements_found": true
   },
   {
@@ -1657,6 +1621,44 @@
    "first_seen": "2026-11-23",
    "new_today": false,
    "description_chars_full": 4779,
+   "requirements_found": true
+  },
+  {
+   "source": "indeed",
+   "refnr": "in-a9853b954d375088",
+   "title": "Quality Data Analyst & Automation Manager (m/w/d)",
+   "company": "fabplus GmbH",
+   "location": "Hamburg, HH, Germany",
+   "posted": "2026-11-23",
+   "first_posted": "",
+   "homeoffice": false,
+   "contract": "",
+   "fulltime": true,
+   "url": "https://de.indeed.com/viewjob?jk=a9853b954d375088",
+   "apply_url": "https://mitarbeiter.fabplus.de/job/view/1931/quality-data-analyst-automation-manager-m-w-d?page_lang=de",
+   "description": "Die fabplus GmbH verbindet fundierte HR-Expertise mit der Begeisterung für innovative Technologien und spannende Projekte. Mit unserer Erfahrung im Recruiting und in der Personalvermittlung unterstützen wir Unternehmen und begleiten Bewerber sowie Mitarbeiter auf ihrem beruflichen Weg – persönlich, zuverlässig und auf Augenhöhe. Dabei legen wir besonderen Wert auf eine partnerschaftliche Zusammenarbeit und eine ganzheitliche Betreuung.\n\n**Vom Süden in den Norden – gestalten Sie unseren nächsten Wachstumsschritt mit!**\n […]\n\n### **Ihre Aufgaben:**\n\n* Enge Zusammenarbeit mit dem Lead Analytics Focal Point zur gemeinsamen Verwaltung, Pflege und Verbesserung bestehender Leistungs-Dashboards, Reporting-Strukturen und Datenpipelines\n* Bereinigung, Modellentwicklung und Analyse von Qualitätsprozessdaten zur Generierung umsetzbarer Erkenntnisse für zentrale operative Stakeholder\n* Unterstützung bei der Automatisierung manueller Reporting-Routinen zur Steigerung der Durchsatzleistung und Reduzierung des operativen Aufwands\n* Dokumentation bestehender Datenstrukturen, Pipeline-Logik, Reporting-Workflows sowie Standard Operating Procedures (SOPs) zur Vermeidung von Wissensmonopolen\n* Gestaltung und Durchführung strukturierter Enablement-Sitzungen, Schulungsmodule und Self-Service-Toolkits für lokale und regionale Teams\n* Weiterqualifizierung der Qualitäts-Teams hinsichtlich grundlegender bis mittlerer Datenkompetenz, Nutzung von Self-Service-Dashboards und datengetriebener Problemlösung\n* Durchführung einer Basisbewertung des aktuellen Qualitätsdatenanalyse-Rahmens zur Identifikation von Prozessengpässen, Datenqualitätslücken und Skalierungsmöglichkeiten\n* Empfehlung von strukturellen und technologischen Verbesserungen zur Weiterentwicklung des Performance-Management-Reifegrads\n* Entwicklung von Zukunftsszenarien für erweiterte Analysefähigkeiten (z.B. prädiktive Qualitätskennzahlen, fortgeschrittene Visualisierungsframeworks) zur Unterstützung der langfristigen Planung wichtiger Arbeitsergebnisse im Vertragszeitraum\n* Dokumentation aller primären Analyseprozesse, Datensätze und Dashboard-Wartungsprotokolle\n* Durchführung lokaler und regionaler Schulungen sowie Bereitstellung schrittweiser Anleitungen für Self-Service-Reporting […]\n\n### **Ihre Qualifikationen:**\n\n### **Ausbildung und Berufserfahrung**\n\n* Bachelor-Studium im Ingenieurwesen, technischen Studium, Wirtschaftsinformatik oder Wirtschaftswissenschaften\n* Mehr als drei Jahre Berufserfahrung in IT / Informationssystemen\n* Mehr als drei Jahre Berufserfahrung in Prozessverbesserung\n* Mehr als drei Jahre Berufserfahrung im Qualitätsmanagement\n* Mehr als drei Jahre Berufserfahrung in der Supply Chain\n\n### **IT-Kenntnisse**\n\n* Vertiefte Anwendungskenntnisse in SAP\n* Kenntnisse in Google Workspace\n* Gute Kenntnisse im Projektmanagement\n* Wünschenswert fundierte Kenntnisse in AI/Gemini\n* Von Vorteil fundierte Kenntnisse in Skywise\n* Von Vorteil Kenntnisse in Google Apps Script […]",
+   "matched_keywords": [
+    "SAP",
+    "KI/AI",
+    "Automatisierung",
+    "Stakeholder",
+    "Schulung/Training"
+   ],
+   "flags": {
+    "german_c1": false,
+    "german_level": null,
+    "english_ok": true,
+    "years_required": 3,
+    "leadership": false,
+    "junior": false,
+    "nrw": false,
+    "off_profile_title": false,
+    "domain_gap": null
+   },
+   "radar_score": 63,
+   "first_seen": "2026-11-25",
+   "new_today": false,
+   "description_chars_full": 4951,
    "requirements_found": true
   },
   {
