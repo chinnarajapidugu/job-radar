@@ -1,6 +1,6 @@
 {
  "date": "2026-11-27",
- "generated": "2026-11-27T09:00:46+00:00",
+ "generated": "2026-11-27T09:04:46+00:00",
  "status": "ok",
  "problems": [],
  "stats": {
@@ -10,15 +10,15 @@
    "errors": [],
    "capped": [
     "Prozessmanager: 300 of 453",
-    "Process Manager: 300 of 382",
+    "Process Manager: 300 of 383",
     "Organisation und Prozesse: 300 of 4308",
     "Operational Excellence: 300 of 308",
     "Lean Management: 300 of 951",
     "Business Analyst: 300 of 515",
     "Anforderungsmanagement: 300 of 448",
-    "Requirements Engineer: 300 of 372",
+    "Requirements Engineer: 300 of 374",
     "ERP Berater: 300 of 1192",
-    "Business Central: 300 of 717",
+    "Business Central: 300 of 716",
     "Microsoft Dynamics: 300 of 1013",
     "Prozessautomatisierung: 300 of 366",
     "Copilot: 300 of 359",
@@ -30,10 +30,10 @@
   },
   "indeed": {
    "searches": 13,
-   "rows": 214,
+   "rows": 218,
    "errors": []
   }
  },
  "candidates": 50,
- "new_today": 26
+ "new_today": 23
 }
