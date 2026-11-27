@@ -1,0 +1,3 @@
+# Job Radar watch-list - PAUSED (21.11.2026): Raja is still deciding how the watch-list should work.
+# While this file has no company lines, no watch-list check runs.
+# Format later:  Display name | text the job board uses in the company name (optional)

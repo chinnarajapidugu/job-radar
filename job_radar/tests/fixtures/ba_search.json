@@ -1,0 +1,676 @@
+{
+ "ergebnisliste": [
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Business Process Analyst (m/w/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-07-31"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "27809",
+      "ort": "Lemwerder",
+      "region": "NIEDERSACHSEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 53.1444322,
+     "laenge": 8.6057459
+    }
+   ],
+   "homeofficemoeglich": false,
+   "chiffrenummer": "DE19904",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-12"
+   },
+   "datumErsteVeroeffentlichung": "2026-07-28",
+   "aenderungsdatum": "2026-11-12T08:51:44.628",
+   "hauptberuf": "Business-Analyst/in",
+   "firma": "Rheinmetall AG",
+   "arbeitgeberKundennummerHash": "mDtoRsc-Vw0swe56F2UrizVz-AWYNSy7i3tzAduv66s=",
+   "referenznummer": "15939-BB-634489-7878-5468-S",
+   "alleBerufe": [
+    "Business-Analyst/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Business Process Analyst (m/w/d) - Firmenkunden",
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-16"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "BEFRISTET",
+   "befristetBis": "2028-08-31",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "68165",
+      "ort": "Mannheim",
+      "region": "BADEN_WUERTTEMBERG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 49.4799363,
+     "laenge": 8.4893782
+    }
+   ],
+   "homeofficemoeglich": true,
+   "homeofficetyp": "ANGABE_IN_PROZENT",
+   "homeofficeprozent": 40,
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-05"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-05",
+   "aenderungsdatum": "2026-11-16T12:14:17.351",
+   "hauptberuf": "Wirtschaftsinformatiker/in (Hochschule)",
+   "firma": "Continentale Krankenversicherung a.G.",
+   "arbeitgeberKundennummerHash": "bt_OQjp8mQr7X1OumlhPF0V2mCeMP6uolk5AIFE749Q=",
+   "referenznummer": "10001-1003969688-S",
+   "alleBerufe": [
+    "Wirtschaftsinformatiker/in (Hochschule)"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Junior Business Process Analyst (m/w/d)",
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-17"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "BEFRISTET",
+   "befristungInMonaten": 18,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "ort": "Wiesbaden",
+      "region": "HESSEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 50.0824043,
+     "laenge": 8.264896
+    }
+   ],
+   "chiffrenummer": "897738/1",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-03"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-22",
+   "aenderungsdatum": "2026-11-17T10:38:45.796",
+   "hauptberuf": "Informatiker/in",
+   "firma": "Hays Professional Solutions GmbH",
+   "arbeitgeberKundennummerHash": "nF9Jyvy-N4dvTYCMY_FarHTKlKIotNkjVKGN4axEcag=",
+   "referenznummer": "13319-897738/1_5150CS-S",
+   "alleBerufe": [
+    "Informatiker/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Business Process Analyst (m/w/d) - Bestand und Output",
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-16"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "68165",
+      "ort": "Mannheim",
+      "region": "BADEN_WUERTTEMBERG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 49.4799363,
+     "laenge": 8.4893782
+    }
+   ],
+   "homeofficemoeglich": true,
+   "homeofficetyp": "ANGABE_IN_PROZENT",
+   "homeofficeprozent": 40,
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-05"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-05",
+   "aenderungsdatum": "2026-11-16T12:31:35.316",
+   "hauptberuf": "Wirtschaftsinformatiker/in (Hochschule)",
+   "firma": "Continentale Krankenversicherung a.G.",
+   "arbeitgeberKundennummerHash": "bt_OQjp8mQr7X1OumlhPF0V2mCeMP6uolk5AIFE749Q=",
+   "referenznummer": "10001-1003969728-S",
+   "alleBerufe": [
+    "Wirtschaftsinformatiker/in (Hochschule)"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Business Process Analyst (m/w/d),Heddesheim,Ludwigsau,Ladbergen",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-10-29"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Saerbecker Str. 42",
+      "plz": "49549",
+      "ort": "Ladbergen",
+      "region": "NORDRHEIN_WESTFALEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 52.141563,
+     "laenge": 7.715556
+    },
+    {
+     "adresse": {
+      "strasse": "Daimlerstraße 4",
+      "plz": "68542",
+      "ort": "Heddesheim, Baden",
+      "region": "BADEN_WUERTTEMBERG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 49.511322,
+     "laenge": 8.6292765
+    },
+    {
+     "adresse": {
+      "land": "DEUTSCHLAND"
+     }
+    }
+   ],
+   "homeofficemoeglich": false,
+   "veroeffentlichungszeitraum": {
+    "von": "2026-04-14"
+   },
+   "datumErsteVeroeffentlichung": "2026-04-14",
+   "aenderungsdatum": "2026-10-29T07:02:50.038",
+   "externeURL": "https://www.finest-jobs.com/stellenanzeige/Business-Process-Analyst-D-575867?cp=BA",
+   "hauptberuf": "Wirtschaftsinformatiker/in - IT-Systeme",
+   "firma": "pfenning logistics GmbH",
+   "referenznummer": "12811-2227826-S",
+   "alleBerufe": [
+    "Wirtschaftsinformatiker/in - IT-Systeme"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Business Planning Process Analyst S/4 HANA (m/w/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-20"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "80809",
+      "ort": "München",
+      "region": "BAYERN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 48.1785599,
+     "laenge": 11.5559027
+    }
+   ],
+   "homeofficemoeglich": false,
+   "chiffrenummer": "33981697",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-12"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-12",
+   "aenderungsdatum": "2026-11-20T07:05:03.151",
+   "externeURL": "https://www.persy.jobs/persy/l/job-jhd6s-b",
+   "hauptberuf": "Betriebsplaner/in",
+   "firma": "YER",
+   "referenznummer": "12288-4996078966-S",
+   "alleBerufe": [
+    "Betriebsplaner/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Data Analyst Process Excellence (m/w/d)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-09"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "35745",
+      "ort": "Herborn, Hessen",
+      "region": "HESSEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 50.6760038,
+     "laenge": 8.2793639
+    }
+   ],
+   "homeofficemoeglich": false,
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-09"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-09",
+   "aenderungsdatum": "2026-11-09T18:25:02.034",
+   "hauptberuf": "Wirtschaftsinformatiker/in (Hochschule)",
+   "alternativBeruf1": "Wirtschaftsingenieur/in",
+   "alternativBeruf2": "Data Scientist",
+   "firma": "Rittal GmbH & Co. KG",
+   "arbeitgeberKundennummerHash": "QhORQqE_WfpeZ-4jaoQe1218rMfheYq30O2SvfWeCfk=",
+   "referenznummer": "10000-1208601274-S",
+   "alleBerufe": [
+    "Wirtschaftsinformatiker/in (Hochschule)",
+    "Wirtschaftsingenieur/in",
+    "Data Scientist"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Data Analyst (m/w/d) für Process & Data Mining in Celonis",
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2027-01-01"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Arabellastraße",
+      "hausnummer": "4",
+      "plz": "81925",
+      "ort": "München",
+      "region": "BAYERN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 48.15315,
+     "laenge": 11.617272
+    }
+   ],
+   "chiffrenummer": "REF10507U",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-10-30"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-30",
+   "aenderungsdatum": "2026-10-30T11:25:39.753",
+   "hauptberuf": "Data-Analyst/in",
+   "firma": "BayWa AG HR Services",
+   "arbeitgeberKundennummerHash": "dHB1FcgaPlhtcXc1X59_2SwZIcAc0-NSI_B-6aannl0=",
+   "referenznummer": "10001-1003939497-S",
+   "alleBerufe": [
+    "Data-Analyst/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "SCM Business Planning Analyst (m/f/d)",
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-18"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Rothenbaumchaussee",
+      "hausnummer": "76-80",
+      "plz": "22529",
+      "ort": "Hamburg",
+      "region": "HAMBURG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 53.596351,
+     "laenge": 9.9585107
+    }
+   ],
+   "chiffrenummer": "R-20015522",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-13"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-13",
+   "aenderungsdatum": "2026-11-18T11:50:25.015",
+   "hauptberuf": "Master of Business Administration",
+   "firma": "Nexperia Germany GmbH",
+   "arbeitgeberKundennummerHash": "Q19P9xup_nrPTH09zBYUz6pHGKiGf4omOShyD67hHKw=",
+   "referenznummer": "10001-1004014287-S",
+   "alleBerufe": [
+    "Master of Business Administration"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Analyst Automatisierung & Analytics (m/w/d) - Köln oder Künzelsau",
+   "quereinstiegGeeignet": true,
+   "weitereBerufe": [
+    "Data & Process Analyst/in",
+    "Business Intelligence & Automation Spezialist/in",
+    "Wirtschaftsingenieur mit IT Bezug"
+   ],
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-11"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Bernerstr.",
+      "hausnummer": "4",
+      "plz": "74653",
+      "ort": "Künzelsau",
+      "region": "BADEN_WUERTTEMBERG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 49.285431,
+     "laenge": 9.7102575
+    },
+    {
+     "adresse": {
+      "plz": "50968",
+      "ort": "Köln",
+      "region": "NORDRHEIN_WESTFALEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 50.902474,
+     "laenge": 6.9652361
+    }
+   ],
+   "homeofficemoeglich": true,
+   "homeofficetyp": "ANGABE_IN_PROZENT",
+   "homeofficeprozent": 40,
+   "chiffrenummer": "JR00005344",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-10-23"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-23",
+   "aenderungsdatum": "2026-11-11T14:15:19.198",
+   "hauptberuf": "Wirtschaftsinformatiker/in (Hochschule)",
+   "alternativBeruf1": "Business-Analyst/in",
+   "alternativBeruf2": "Business-Intelligence-Consultant",
+   "firma": "Albert Berner Deutschland GmbH",
+   "arbeitgeberKundennummerHash": "HQ9nZyTKz99B1ShJJpL6SHVU99vRxXb3YlpAWSjs9Jk=",
+   "referenznummer": "10001-1003901329-S",
+   "alleBerufe": [
+    "Business-Analyst/in",
+    "Business Intelligence & Automation Spezialist/in",
+    "Data & Process Analyst/in",
+    "Business-Intelligence-Consultant",
+    "Wirtschaftsinformatiker/in (Hochschule)",
+    "Wirtschaftsingenieur mit IT Bezug"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "(Senior) Analyst, International Markets",
+   "quereinstiegGeeignet": false,
+   "weitereBerufe": [
+    "(Senior) Analyst, International Markets"
+   ],
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-06"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "10117",
+      "ort": "Berlin",
+      "region": "BERLIN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 52.517272163,
+     "laenge": 13.388290438
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-06"
+   },
+   "datumErsteVeroeffentlichung": "2026-11-06",
+   "aenderungsdatum": "2026-11-06T16:40:22.526",
+   "hauptberuf": "Expansionsmanager/in",
+   "firma": "Delivery Hero SE",
+   "arbeitgeberKundennummerHash": "aOkp7Iab4FbBnF1v_v1QySXMnUjCAQGWkxJz8dEFdHc=",
+   "referenznummer": "20390-JR0087491-S",
+   "alleBerufe": [
+    "(Senior) Analyst, International Markets",
+    "Expansionsmanager/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Senior Product Analyst (all genders)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-06"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Valeska-Gert-Straße 5",
+      "plz": "10243",
+      "ort": "Berlin",
+      "region": "BERLIN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 52.506468,
+     "laenge": 13.441248
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-10-21"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-21",
+   "aenderungsdatum": "2026-10-21T07:32:34.338",
+   "hauptberuf": "Data-Analyst/in",
+   "firma": "Zalando SE",
+   "arbeitgeberKundennummerHash": "6j1LD7GT5Ptmu4Kjh_aAXrzBy8l2iE9iGSfd_WjRWHc=",
+   "referenznummer": "18251-34008-S",
+   "alleBerufe": [
+    "Data-Analyst/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Principal Product Analyst (all genders)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-08-25"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Valeska-Gert-Straße 5",
+      "plz": "10243",
+      "ort": "Berlin",
+      "region": "BERLIN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 52.506468,
+     "laenge": 13.441248
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-08-25"
+   },
+   "datumErsteVeroeffentlichung": "2026-08-25",
+   "aenderungsdatum": "2026-08-25T07:27:28.089",
+   "hauptberuf": "Data-Analyst/in",
+   "firma": "Zalando SE",
+   "arbeitgeberKundennummerHash": "6j1LD7GT5Ptmu4Kjh_aAXrzBy8l2iE9iGSfd_WjRWHc=",
+   "referenznummer": "18251-32202-S",
+   "alleBerufe": [
+    "Data-Analyst/in"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "IT Business Analyst (m/f/d)",
+   "weitereBerufe": [
+    "IT-Projektmanager",
+    "Business Process Analyst",
+    "Prozessmanager"
+   ],
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2026-11-20"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "KEINE_ANGABE",
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "strasse": "Carl-Benz-Str.",
+      "hausnummer": "28",
+      "plz": "57299",
+      "ort": "Burbach, Siegerl",
+      "region": "NORDRHEIN_WESTFALEN",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 50.752683,
+     "laenge": 8.1084915
+    }
+   ],
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-18"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-12",
+   "aenderungsdatum": "2026-11-20T12:15:19.538",
+   "hauptberuf": "Business-Analyst/in",
+   "alternativBeruf1": "Wirtschaftsinformatiker/in - IT-Systeme",
+   "firma": "IPG Photonics GmbH & Co. KG",
+   "arbeitgeberKundennummerHash": "o30TC9bD0ePNV6zldfRwWJwu5uy-7vjVtppb_f4KG2U=",
+   "referenznummer": "10001-1003840053-S",
+   "alleBerufe": [
+    "Business Process Analyst",
+    "Business-Analyst/in",
+    "Wirtschaftsinformatiker/in - IT-Systeme",
+    "IT-Projektmanager",
+    "Prozessmanager"
+   ]
+  },
+  {
+   "stellenangebotsart": "ARBEIT",
+   "stellenangebotsTitel": "Logistics Cost Analyst (d/f/m)",
+   "quereinstiegGeeignet": false,
+   "arbeitszeitSchichtNachtWochenende": false,
+   "arbeitszeitTeilzeitAbend": false,
+   "arbeitszeitTeilzeitNachmittag": false,
+   "arbeitszeitTeilzeitVormittag": false,
+   "arbeitszeitTeilzeitFlexibel": false,
+   "arbeitszeitVollzeit": true,
+   "eintrittszeitraum": {
+    "von": "2027-01-01"
+   },
+   "verguetungsangabe": "KEINE_ANGABEN",
+   "vertragsdauer": "UNBEFRISTET",
+   "istGeringfuegigeBeschaeftigung": false,
+   "stellenlokationen": [
+    {
+     "adresse": {
+      "plz": "21129",
+      "ort": "Hamburg",
+      "region": "HAMBURG",
+      "land": "DEUTSCHLAND"
+     },
+     "breite": 53.5212621,
+     "laenge": 9.8558503
+    }
+   ],
+   "homeofficemoeglich": false,
+   "chiffrenummer": "JR10437348",
+   "veroeffentlichungszeitraum": {
+    "von": "2026-11-12"
+   },
+   "datumErsteVeroeffentlichung": "2026-10-13",
+   "aenderungsdatum": "2026-11-12T09:59:44.768",
+   "hauptberuf": "Controller/in",
+   "firma": "Airbus Operations GmbH Werk Bremen",
+   "arbeitgeberKundennummerHash": "ZjuHvEFx0XQNk-VzUu-TPuSZMtB6xqeygT9Fw_L7ZGg=",
+   "referenznummer": "16947-976425016-S",
+   "alleBerufe": [
+    "Controller/in"
+   ]
+  }
+ ],
+ "maxErgebnisse": 32
+}
