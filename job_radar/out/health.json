@@ -1,33 +1,33 @@
 {
  "date": "2026-11-27",
- "generated": "2026-11-27T17:22:41+00:00",
- "trigger": "push",
- "cron": "",
+ "generated": "2026-11-27T21:14:47+00:00",
+ "trigger": "schedule",
+ "cron": "17 12 * * *",
  "status": "ok",
  "problems": [],
  "stats": {
   "arbeitsagentur": {
    "searches": 56,
-   "rows": 7538,
+   "rows": 7533,
    "errors": [],
    "capped": [
     "Prozessmanager: 300 of 463",
-    "Process Manager: 300 of 379",
-    "Organisation und Prozesse: 300 of 4344",
+    "Process Manager: 300 of 378",
+    "Organisation und Prozesse: 300 of 4343",
     "Operational Excellence: 300 of 304",
-    "Lean Management: 300 of 955",
+    "Lean Management: 300 of 954",
     "Business Analyst: 300 of 517",
-    "Anforderungsmanagement: 300 of 468",
-    "Requirements Engineer: 300 of 375",
-    "ERP Berater: 300 of 1252",
-    "Business Central: 300 of 723",
+    "Anforderungsmanagement: 300 of 465",
+    "Requirements Engineer: 300 of 372",
+    "ERP Berater: 300 of 1251",
+    "Business Central: 300 of 722",
     "Microsoft Dynamics: 300 of 1033",
     "Prozessautomatisierung: 300 of 368",
     "Copilot: 300 of 359",
-    "KI Prozesse: 300 of 1858",
-    "Digital Transformation: 300 of 1382",
+    "KI Prozesse: 300 of 1856",
+    "Digital Transformation: 300 of 1380",
     "Junior Consultant: 300 of 347",
-    "Traineeprogramm: 300 of 480"
+    "Traineeprogramm: 300 of 479"
    ]
   },
   "indeed": {
