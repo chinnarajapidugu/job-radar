@@ -94,7 +94,7 @@ AGENCY = re.compile(
     r"|itera campus|interstaff|armon\b|jobs? ?gmbh"
     r"|talentpartner|talent partner|personalmanagement|power people|hyrup|expertum|ekkiden|westhouse|solcom"
     r"|etengo|questax|wematch|jobleads|top itservices|bindan|i\.k\. hofmann|dis ag|kelly services|avantgarde experts"
-    r"|personalpartner|people consult|headhunt|executive search|vermittlung",
+    r"|personalpartner|people consult|headhunt|executive search|vermittlung|constaff|\byer\b|gi group|tempus|aristo|dis ag",
     re.I)
 # core process/BA/ERP titles get the full title bonus; broader matches (AI, data, trainee ...) a smaller one
 CORE_TITLE = re.compile(
