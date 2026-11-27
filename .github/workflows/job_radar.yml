@@ -53,6 +53,8 @@ jobs:
       - name: Collect
         if: steps.fresh.outputs.skip != 'true'
         working-directory: job_radar
+        env:
+          RADAR_CRON: ${{ github.event.schedule }}
         run: python collect.py
       - name: Save results
         if: always() && steps.fresh.outputs.skip != 'true'

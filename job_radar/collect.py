@@ -20,6 +20,7 @@ import argparse
 import base64
 import datetime as dt
 import json
+import os
 import re
 import sys
 import time
@@ -627,6 +628,9 @@ def main(argv=None) -> int:
     txt = json.dumps(result, ensure_ascii=False, indent=1)
     (OUT / "latest.json").write_text(txt, encoding="utf-8")
     (OUT / "health.json").write_text(json.dumps({"date": today.isoformat(), "generated": result["generated"],
+                                                  # what started this run: schedule / push / workflow_dispatch / local
+                                                  "trigger": os.environ.get("GITHUB_EVENT_NAME", "local"),
+                                                  "cron": os.environ.get("RADAR_CRON", ""),
                                                   **health, "stats": {k: {kk: vv for kk, vv in v.items()
                                                   if kk != "hits_per_keyword"} for k, v in stats.items()},
                                                   "candidates": len(best), "new_today": sum(1 for r in best if r["new_today"])},
