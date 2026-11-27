@@ -63,5 +63,5 @@ jobs:
           git config user.email "job-radar-bot@users.noreply.github.com"
           git add job_radar/out job_radar/state
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
-          git commit -m "Job Radar $(date -u +%Y-%m-%d)"
+          git commit -m "Job Radar $(date -u +%Y-%m-%d) [${{ github.event_name }} ${{ github.event.schedule }}]"
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
