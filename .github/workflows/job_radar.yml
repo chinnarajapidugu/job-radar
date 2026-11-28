@@ -4,8 +4,12 @@ name: Job Radar
 
 on:
   schedule:
-    - cron: "17 12 * * *"        # 13:17 Berlin in winter (14:17 in summer) - before the 15:59 digest
-    - cron: "41 13 * * *"        # backup run 14:41 Berlin: only collects if the first run did not produce today's file
+    # GitHub often starts scheduled runs hours late (27.11: the 12:17 UTC slot ran at 21:12 UTC), so there are
+    # several slots; each one after the first successful run of the day is skipped (see "Skip if ..." below).
+    - cron: "17 5 * * *"         # 06:17 Berlin (winter)
+    - cron: "41 8 * * *"         # 09:41 backup
+    - cron: "11 11 * * *"        # 12:11 backup
+    - cron: "47 12 * * *"        # 13:47 backup - still before the 15:59 digest
   workflow_dispatch: {}          # "Run workflow" button on GitHub
   push:
     branches: [main]
@@ -31,7 +35,7 @@ jobs:
         id: fresh
         run: |
           today=$(TZ=Europe/Berlin date +%F)
-          if [ "${{ github.event_name }}" = "schedule" ] && [ "${{ github.event.schedule }}" = "41 13 * * *" ] \
+          if [ "${{ github.event_name }}" = "schedule" ] \
              && grep -q "\"date\": \"$today\"" job_radar/out/latest.json 2>/dev/null; then
             echo "skip=true" >> "$GITHUB_OUTPUT"; echo "Feed for $today already exists - nothing to do."
           else

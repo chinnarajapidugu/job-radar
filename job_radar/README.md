@@ -18,7 +18,7 @@ relevant posting at a company in `watchlist.txt`.
 
 **Health:** every run writes `out/health.json` (`ok` / `degraded` / `broken` + the problems found: too few rows from a
 source, failed searches, missing descriptions, requirements not found). A `broken` run fails the workflow, so GitHub
-e-mails the owner. A backup run at 14:41 Berlin collects again if the 13:17 run did not produce today's file.
+e-mails the owner. Scheduled slots 06:17, 09:41, 12:11 and 13:47 Berlin (GitHub often starts schedules hours late); every slot after the first successful run of the day is skipped.
 
 **Descriptions** are trimmed by section: the requirements part ("Ihr Profil") is always kept in full, then tasks,
 intro and a short contact block; benefits and company boilerplate are dropped (`requirements_found` says whether a
