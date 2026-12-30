@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "generated": "2026-12-29T13:40:35+00:00",
+ "date": "2026-12-30",
+ "generated": "2026-12-30T12:56:49+00:00",
  "trigger": "schedule",
  "cron": "17 5 * * *",
  "status": "ok",
@@ -8,34 +8,35 @@
  "stats": {
   "arbeitsagentur": {
    "searches": 56,
-   "rows": 7566,
+   "rows": 7580,
    "errors": [],
    "capped": [
-    "Prozessmanager: 300 of 455",
-    "Process Manager: 300 of 396",
-    "Organisation und Prozesse: 300 of 4261",
-    "Operational Excellence: 300 of 366",
-    "Process Excellence: 300 of 314",
-    "Lean Management: 300 of 916",
-    "Business Analyst: 300 of 551",
-    "Anforderungsmanagement: 300 of 487",
-    "Requirements Engineer: 300 of 377",
+    "Prozessmanager: 300 of 452",
+    "Process Manager: 300 of 397",
+    "Organisation und Prozesse: 300 of 4273",
+    "Operational Excellence: 300 of 362",
+    "Process Excellence: 300 of 317",
+    "Lean Management: 300 of 913",
+    "Business Analyst: 300 of 553",
+    "Anforderungsmanagement: 300 of 482",
+    "Requirements Engineer: 300 of 386",
     "ERP Berater: 300 of 1196",
-    "Business Central: 300 of 743",
-    "Microsoft Dynamics: 300 of 1042",
-    "Prozessautomatisierung: 300 of 401",
-    "Copilot: 300 of 440",
-    "KI Prozesse: 300 of 2026",
-    "Digital Transformation: 300 of 1518",
-    "Traineeprogramm: 300 of 480"
+    "Business Central: 300 of 736",
+    "Microsoft Dynamics: 300 of 1040",
+    "Prozessautomatisierung: 300 of 402",
+    "Copilot: 300 of 442",
+    "KI Prozesse: 300 of 2022",
+    "Digital Transformation: 300 of 1491",
+    "Junior Consultant: 300 of 301",
+    "Traineeprogramm: 300 of 474"
    ]
   },
   "indeed": {
    "searches": 13,
-   "rows": 58,
+   "rows": 80,
    "errors": []
   }
  },
  "candidates": 50,
- "new_today": 5
+ "new_today": 11
 }
